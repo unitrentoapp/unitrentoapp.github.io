@@ -134,10 +134,10 @@
     "profiles": [],
     "available": true,
     "status": {
-      "type": "offline",
+      "type": "online",
       "message": {
-        "it": "Temporaneamente non disponibile",
-        "en": "Temporarily not available"
+        "it": "",
+        "en": ""
       }
     },
     "supportUrl": "https://servicedesk.unitn.it/go/{lang}?s=S00247"
