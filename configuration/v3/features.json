@@ -196,7 +196,7 @@
   },
   {
     "name": "vcard",
-    "profiles": ["admin"],
+    "profiles": ["vcard.user"],
     "available": true,
     "status": {
       "type": "online",
