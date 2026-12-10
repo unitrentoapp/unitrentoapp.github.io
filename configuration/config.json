@@ -1,10 +1,10 @@
 {
   "app": {
     "status": {
-      "type": "inactive",
+      "type": "active",
       "message": {
-        "it": "Manutenzione programmata sistemi IT",
-        "en": "Scheduled IT Systems Maintenance"
+        "it": "",
+        "en": ""
       },
       "linkServiceDesk": true
     },
